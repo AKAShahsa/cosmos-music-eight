@@ -1,2 +1,1 @@
-# cosmos-music-eight
-version 2
+# cosmos-music
